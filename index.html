@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kanpais — Marketing that moves people & things</title>
+  <meta name="description" content="Kanpais is a cross-border marketing company helping ideas, people, and products move between Japan and Australia." />
+  <meta name="theme-color" content="#0b1020" />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:rgba(255,255,255,.06);
+      --line:rgba(255,255,255,.10);
+      --text:#eef2ff;
+      --muted:rgba(238,242,255,.72);
+      --muted2:rgba(238,242,255,.55);
+      --accent:#7dd3fc;
+      --accent2:#a78bfa;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(167,139,250,.35), transparent 55%),
+        radial-gradient(900px 500px at 85% 20%, rgba(125,211,252,.30), transparent 55%),
+        radial-gradient(1100px 650px at 50% 105%, rgba(125,211,252,.14), transparent 60%),
+        var(--bg);
+    }
+    a{color:inherit}
+    .wrap{max-width:1040px;margin:0 auto;padding:28px 18px 56px}
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:14px 14px;
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:rgba(0,0,0,.18);
+      backdrop-filter: blur(10px);
+    }
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:40px;height:40px;border-radius:14px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      display:grid;place-items:center;
+      color:#081024;font-weight:900;
+      box-shadow: 0 10px 30px rgba(125,211,252,.12);
+    }
+    .brandname{display:flex;flex-direction:column;line-height:1.1}
+    .brandname b{letter-spacing:.12em;font-size:12px;color:var(--muted2)}
+    .brandname span{font-size:14px;color:var(--muted)}
+    .navlinks{display:flex;gap:10px;align-items:center}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;border-radius:14px;
+      text-decoration:none;font-weight:700;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+    }
+    .btn.primary{
+      border-color:rgba(125,211,252,.35);
+      background:linear-gradient(135deg, rgba(125,211,252,.95), rgba(167,139,250,.90));
+      color:#07101f;
+    }
+    .hero{
+      margin-top:22px;
+      border:1px solid var(--line);
+      border-radius:22px;
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.04));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero-inner{padding:34px 22px 26px}
+    .kicker{
+      display:inline-flex;gap:10px;align-items:center;
+      padding:8px 12px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(0,0,0,.18);
+      color:var(--muted);
+      font-weight:650;font-size:13px;
+    }
+    .dot{width:8px;height:8px;border-radius:99px;background:var(--accent)}
+    h1{margin:14px 0 10px;font-size:46px;line-height:1.05;letter-spacing:-.02em}
+    .sub{max-width:760px;color:var(--muted);font-size:17px;line-height:1.7;margin:0 0 18px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 6px}
+    .small{color:var(--muted2);font-size:13px;margin-top:10px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .card{
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:var(--card);
+      padding:16px;
+    }
+    .card h3{margin:0 0 6px;font-size:16px}
+    .card p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+    .section{margin-top:16px;display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+    .panel{
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:rgba(0,0,0,.14);
+      padding:18px;
+    }
+    .panel h2{margin:0 0 8px;font-size:18px}
+    .panel p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+    .list{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+    .list li{
+      display:flex;gap:10px;align-items:flex-start;
+      color:var(--muted);font-size:14px;line-height:1.6
+    }
+    .check{
+      width:18px;height:18px;border-radius:6px;
+      background:rgba(125,211,252,.18);
+      border:1px solid rgba(125,211,252,.28);
+      display:grid;place-items:center;flex:0 0 auto;margin-top:2px;
+      color:var(--accent);font-weight:900;font-size:12px;
+    }
+    footer{
+      margin-top:18px;
+      display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;
+      color:var(--muted2);font-size:13px;
+    }
+    .link{color:var(--text);opacity:.9}
+    .divider{opacity:.35}
+    @media (max-width:860px){
+      h1{font-size:38px}
+      .grid{grid-template-columns:1fr}
+      .section{grid-template-columns:1fr}
+      .navlinks{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <div class="logo">K</div>
+        <div class="brandname">
+          <b>KANPAIS</b>
+          <span>Marketing that moves people & things</span>
+        </div>
+      </div>
+      <nav class="navlinks">
+        <a class="btn" href="#services">Services</a>
+        <a class="btn" href="#about">Approach</a>
+        <a class="btn primary" href="mailto:hello@kanpais.com?subject=Kanpais%20Enquiry">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-inner">
+        <div class="kicker"><span class="dot"></span> Japan ↔ Australia • Cross-border marketing</div>
+        <h1>Marketing that moves people & things.</h1>
+        <p class="sub">
+          Kanpais helps brands grow across borders—turning strategy into launch-ready execution.
+          We align story, channels, and operations so momentum is real (not just slides).
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="mailto:hello@kanpais.com?subject=Kanpais%20Enquiry">Email hello@kanpais.com</a>
+          <a class="btn" href="#services">See services</a>
+        </div>
+        <div class="small">Based in Australia / Japan • Fast pilots • Clear deliverables</div>
+
+        <section id="services" class="grid" aria-label="Services">
+          <div class="card">
+            <h3>Go-to-Market</h3>
+            <p>Positioning, messaging, and launch plans built for local culture and real conversion.</p>
+          </div>
+          <div class="card">
+            <h3>Digital & CRM</h3>
+            <p>Landing pages, email/CRM journeys, analytics, and optimisation to lift performance.</p>
+          </div>
+          <div class="card">
+            <h3>Partnerships & Ops</h3>
+            <p>Vendor coordination, localisation QA, and cross-border workflows that keep projects moving.</p>
+          </div>
+        </section>
+
+        <section class="section" id="about">
+          <div class="panel">
+            <h2>How we create momentum</h2>
+            <p>
+              We start with the smallest experiment that proves demand—then scale what works.
+              Expect fast feedback loops, clear scope, and practical outputs you can ship.
+            </p>
+            <ul class="list">
+              <li><span class="check">✓</span>Strategy → assets → launch (end-to-end)</li>
+              <li><span class="check">✓</span>JP ↔ EN cultural accuracy and brand safety</li>
+              <li><span class="check">✓</span>Metrics-first improvement after launch</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h2>Contact</h2>
+            <p>
+              Share your market, timeline, and what you’re trying to move. We’ll reply with next steps and a simple plan.
+            </p>
+            <div class="cta" style="margin-top:12px">
+              <a class="btn primary"
+                 href="mailto:hello@kanpais.com?subject=Kanpais%20Enquiry&body=Hi%20Kanpais%2C%0A%0AI%27m%20interested%20in%3A%20%0AMarket%3A%20%0ATimeline%3A%20%0AGoal%3A%20%0A%0AThanks%2C">
+                Send an enquiry
+              </a>
+              <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <div>© <span id="y"></span> Kanpais.</div>
+          <div>
+            <a class="link" href="mailto:hello@kanpais.com">hello@kanpais.com</a>
+            <span class="divider"> · </span>
+            <a class="link" href="#services">Services</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
